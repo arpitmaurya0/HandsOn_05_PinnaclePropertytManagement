@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DataAccessLayer/DataAccessLayer.csproj" />
+  <Project Path="HandsOn_05_PinnaclePropertytManagement/HandsOn_05_PinnaclePropertytManagement.csproj" />
+</Solution>
